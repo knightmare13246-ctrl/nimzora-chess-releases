@@ -4,7 +4,7 @@
 
 <h1 align="center">Nimzora Chess</h1>
 
-<p align="center"><b>A free chess workstation for Windows.</b><br>
+<p align="center"><b>A free chess workstation for Windows ecosystem.</b><br>
 Stockfish, Lc0 and Maia analysis, game review, big databases, puzzles and a talking coach.<br>
 Runs entirely on your PC. No account, no subscription.</p>
 
